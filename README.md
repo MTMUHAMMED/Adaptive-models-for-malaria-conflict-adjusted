@@ -1,4 +1,5 @@
-# R code for an Adaptive Gaussian Random Field (AGMRF) 
+# R code for an "Bayesian Spatial Modeling of Conflict-Adjusted Under-Five Malaria Prevalence in Nigeria"
+
 Attached are the codes for the work entitled "Bayesian Spatial Modeling of Conflict-Adjusted Under-Five Malaria Prevalence in
 Nigeria" by M.T. Muhammed et al.  
 The codes are:

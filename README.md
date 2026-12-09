@@ -1,7 +1,9 @@
 # R code for "Bayesian Spatial Modeling of Conflict-Adjusted Under-Five Malaria Prevalence in Nigeria"
 
 Attached are the codes for the work entitled "Bayesian Spatial Modeling of Conflict-Adjusted Under-Five Malaria Prevalence in
-Nigeria" by M.T. Muhammed et al.  
+Nigeria" by M.T. Muhammed et al.
+To reproduce the work, kind write to https://dhsprogram.com/ for permission to use their data (Nigeria Malaria Indicator Survey 2021 (NMIS) and georeferenced data (NGGE81FL_NMIS_2021/NGGE81FL.shp). Those data are not available in our current repository due to data privacy law.,
+
 The codes are:
 
 Step 1-- "1.Conflict zone.R": Here we clean and categorize the ACLED data for our work into various conflict zones and visualized

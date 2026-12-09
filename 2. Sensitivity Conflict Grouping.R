@@ -90,9 +90,9 @@ sum(acled_one_year$fatalities, na.rm = TRUE)
 nmis_gps_raw <- st_read("NGGE81FL_NMIS_2021/NGGE81FL.shp",quiet = TRUE) |> 
   clean_names()
 #NB: The data "NGGE81FL_NMIS_2021/NGGE81FL.shp" wouldn't be available for download (fork)
-# on the GitHub due to data privacy law as it contain location of household during the survey. 
+# on the GitHub due to data privacy law as it contains locations of households during the survey. 
 # Download it via https://dhsprogram.com/  (NMIS 2021 Geo-coordinates(NGGE81FL_NMIS_2021/NGGE81FL.shp)) 
-# with writen permission from DHS.
+# with written permission from DHS. THANKS FOR YOUR UNDERSTANDING
 #-------------------------------------------------------------------------------------------#
 # Examine the variable names
 names(nmis_gps_raw)

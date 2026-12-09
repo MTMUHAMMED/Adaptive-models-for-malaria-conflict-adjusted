@@ -36,22 +36,22 @@ data <- NMIS2021_Conflict_data_10km |>
 #--------------------------------------------------------------#
 ################# DESCRIPTIVE STATISTICS ##################
 #   SUMMARY OF OBSERVATION DATA  ######################################
-#library(gtsummary)
-#data_descrip <- data |> select(-c(REGNAME, REGCODE,cluster_id, year))
+library(gtsummary)
+data_descrip <- data |> select(-c(REGNAME, REGCODE,cluster_id, year))
 
-#data_pcent <- data_descrip |> 
-#  tbl_summary(
-#    by = conflict_intensity,                                    
-#    statistic = list(all_continuous() ~ "{mean}±{sd}",   # mean ± SD for numeric
-#                     all_categorical() ~ "{n}({p}%)"), # counts and percentages
-#    digits = all_continuous() ~ 2
-#  ) |> 
-#  add_n() |>              # adds total N
-#  add_overall() |>       # adds overall column
-#  modify_header(label = "Characteristics") |> 
-#  bold_labels()
-
-#as_gt(data_pcent) |>  gt::gtsave("data_description.docx")
+data_pcent <- data_descrip |> 
+  tbl_summary(
+    by = conflict_intensity,                                    
+    statistic = list(all_continuous() ~ "{mean}±{sd}",   # mean ± SD for numeric
+                     all_categorical() ~ "{n}({p}%)"), # counts and percentages
+    digits = all_continuous() ~ 2
+  ) |> 
+  add_n() |>              # adds total N
+  add_overall() |>       # adds overall column
+  modify_header(label = "Characteristics") |> 
+  bold_labels()
+#data_pcent
+as_gt(data_pcent) |>  gt::gtsave("data_description1.docx")
 
 ###################################################################
 # Neighborhood matrix (from Nigeria shapefile)

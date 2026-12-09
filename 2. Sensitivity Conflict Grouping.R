@@ -89,7 +89,9 @@ sum(acled_one_year$fatalities, na.rm = TRUE)
 
 nmis_gps_raw <- st_read("NGGE81FL_NMIS_2021/NGGE81FL.shp",quiet = TRUE) |> 
   clean_names()
-
+#NB: The data "NGGE81FL_NMIS_2021/NGGE81FL.shp" wouldn't be available
+# on the GitHub due to data privacy law. 
+# Download it via https://dhsprogram.com/  (NMIS 2021 Geocoordinates) with writen permission
 # Examine the variable names
 names(nmis_gps_raw)
 
@@ -313,7 +315,7 @@ mean(cluster_conflict_15km$any_conflict) * 100
 # Read in malaria data
 load("Malaria_2010_2021_covariates.RData")
 nmis_unit <- cleaned_data |> filter(year==2021)
-#View(nmis_unit)
+View(nmis_unit)
 length(unique(nmis_unit$cluster))
 # Ensure the cluster identification variables have the same type
 nmis_unit <- nmis_unit |> 

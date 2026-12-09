@@ -13,8 +13,8 @@ library(pacman)
 library(patchwork)
 
 # Data
-load("NMIS2021_Conflict_data.RData")
-#View(NMIS2021_Conflict_data)
+load("NMIS2021_Conflict_data.RData") 
+View(NMIS2021_Conflict_data)
 
 #--------------------------------------------------------------#
 # CONVERTING THE VARIABLES TO FACTORS
